@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI Library · Openink Agency</title>
+  <meta name="description"
+    content="Guide de styles et bibliothèque de composants UI d'Openink Agency : header, footer, boutons, formulaires, sections, carrousels et plus." />
+  <meta property="og:title" content="UI Library · Openink Agency" />
+  <meta property="og:description" content="Tous les composants réutilisables du site Openink Agency." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://openink.fr/components.html" />
+  <link rel="canonical" href="https://openink.fr/components.html" />
+  <meta name="theme-color" content="#0b0b16" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logo/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/logo/favicon-192.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo/favicon-192.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="preload" href="assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-semibold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/utilities.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/pages/components-page.css" />
+</head>
+
+<body data-page="components">
+  <a class="skip-link" href="#contenu-principal">Passer au contenu</a>
+  <header class="site-header" data-theme="clair">
+    <div class="container flex-between">
+      <a class="logo" href="index.html" aria-label="Accueil Openink Agency">
+        <img src="assets/img/logo/openink-logo.svg" alt="Openink Agency" width="160" height="40" />
+  <img src="assets/img/logo/openink-logo.webp"
+       srcset="assets/img/logo/openink-logo-80.webp 80w, assets/img/logo/openink-logo-160.webp 160w, assets/img/logo/openink-logo.webp 320w"
+       sizes="(max-width: 400px) 80px, (max-width: 800px) 160px, 320px"
+       alt="Openink Agency" width="160" height="40" loading="lazy" />
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu principal">
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+      </button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="works.html">Réalisations</a></li>
+          <li><a href="about.html">Agence</a></li>
+          <li><a class="is-active" href="components.html">Composants</a></li>
+          <li><a class="btn btn--primary" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal" class="components-guide">
+    <div class="container">
+      <header class="guide-header">
+        <h1>Bibliothèque de composants UI</h1>
+        <p>Cette page présente l'ensemble des éléments utilisés sur le site Openink Agency. Chaque composant est
+          accompagné d'un exemple interactif et d'un extrait de code HTML.</p>
+        <nav class="guide-nav" aria-label="Sommaire de la page">
+          <ul>
+            <li><a href="#headers">Headers</a></li>
+            <li><a href="#footers">Footers</a></li>
+            <li><a href="#typographie">Typographie</a></li>
+            <li><a href="#boutons">Boutons</a></li>
+            <li><a href="#formulaires">Formulaires</a></li>
+            <li><a href="#cards">Cartes</a></li>
+            <li><a href="#grilles">Grilles</a></li>
+            <li><a href="#sections">Sections types</a></li>
+            <li><a href="#carrousels">Carrousels</a></li>
+            <li><a href="#modales">Modales & accordéons</a></li>
+            <li><a href="#utilitaires">Éléments utilitaires</a></li>
+          </ul>
+        </nav>
+      </header>
+    </div>
+
+    <section id="headers" class="guide-section" aria-labelledby="headers-titre">
+      <div class="container">
+        <h2 id="headers-titre">Header & menu</h2>
+        <article class="guide-example">
+          <h3>Version claire</h3>
+          <div class="example-preview">
+            <header class="site-header" data-theme="clair">
+              <div class="container">
+                <h2 id="headers-titre">Header clair (extrait réel)</h2>
+                <div class="example-preview">
+                  <header class="site-header" data-theme="clair">
+                    <div class="container flex-between">
+                      <a class="logo" href="index.html" aria-label="Accueil Openink Agency">
+                        <img src="assets/img/logo/openink-logo.svg" alt="Openink Agency" width="160" height="40" />
+                      </a>
+                      <button class="nav-toggle" aria-expanded="false" aria-controls="navigation"
+                        aria-label="Menu principal">
+                        <span class="nav-toggle__line" aria-hidden="true"></span>
+                        <span class="nav-toggle__line" aria-hidden="true"></span>
+                      </button>
+                      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+                        <ul>
+                          <li><a href="services.html">Services</a></li>
+                          <li><a href="works.html">Réalisations</a></li>
+                          <li><a href="about.html">Agence</a></li>
+                          <li><a href="components.html">Composants</a></li>
+                          <li><a class="btn btn--primary" href="contact.html">Contact</a></li>
+                        </ul>
+                      </nav>
+                    </div>
+                  </header>
+                </div>
+              </div>
+
+              <section id="footers" class="guide-section" aria-labelledby="footers-titre">
+                &lt;div class="container grid grid--3"&gt;...&lt;/div&gt;
+                &lt;/footer&gt;</code></pre>
+                <div class="container">
+                  <h2 id="footers-titre">Footer (extrait réel)</h2>
+                  <div class="example-preview">
+                    <footer class="site-footer" aria-label="Pied de page">
+                      <div class="container grid grid--3">
+                        <div>
+                          <a class="logo" href="/index.html">
+                            <img src="assets/img/logo/openink-mark.svg" alt="Openink Agency" width="64" height="64" />
+      <img src="assets/img/logo/openink-mark.webp"
+        srcset="assets/img/logo/openink-mark-32.webp 32w, assets/img/logo/openink-mark-64.webp 64w, assets/img/logo/openink-mark.webp 128w"
+        sizes="(max-width: 400px) 32px, (max-width: 800px) 64px, 128px"
+        alt="Openink Agency" width="64" height="64" loading="lazy" />
+                          </a>
+                          <p data-footer-adresse>Agence branding & digital basé à Nantes, actif dans le monde entier.
+                          </p>
+                          <p data-footer-contact>
+                            <strong>Contact direct :</strong>
+                            <a href="mailto:bonjour@openink.agency">openink.agency@gmail.com</a>
+                          </p>
+                        </div>
+                        <nav aria-label="Navigation secondaire">
+                          <h2 class="footer-title">Navigation</h2>
+                          <ul>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="works.html">Réalisations</a></li>
+                            <li><a href="about.html">Agence</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="legal.html">Legal</a></li>
+                            <li><a href="components.html">UI Kits</a></li>
+                          </ul>
+                        </nav>
+                        <div>
+                          <h2 class="footer-title">Restez connectés</h2>
+                          <ul class="social-list" id="social-links" aria-live="polite"></ul>
+                          <p class="footer-note" data-footer-copyright>© <span data-year></span> Openink Agency. Tous
+                            droits réservés.</p>
+                        </div>
+                      </div>
+                    </footer>
+                  </div>
+                </div>
+              </section>
+
+              <section id="typographie" class="guide-section" aria-labelledby="typographie-titre">
+                <div class="container">
+                  <h2 id="typographie-titre">Typographie</h2>
+                  <div class="typography-sample">
+                    <h1>H1 — Titre héro</h1>
+                    <h2>H2 — Titre section</h2>
+                    <h3>H3 — Sous-titre</h3>
+                    <h4>H4 — Accroche</h4>
+                    <h5>H5 — Légende</h5>
+                    <h6>H6 — Métadonnée</h6>
+                    <p>Paragraphe standard. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <p><strong>Texte en gras</strong> · <em>Texte en italique</em> · <a href="#">Lien textuel</a></p>
+                    <blockquote>« Citation longue illustrant le ton éditorial. »</blockquote>
+                    <ul>
+                      <li>Liste à puces</li>
+                      <li>Deuxième élément</li>
+                    </ul>
+                  </div>
+                  <pre><code class="language-html">&lt;h1&gt;Titre héro&lt;/h1&gt;
+&lt;p&gt;Paragraphe standard&lt;/p&gt;
+&lt;blockquote&gt;« Citation »&lt;/blockquote&gt;</code></pre>
+                </div>
+              </section>
+
+              <section id="boutons" class="guide-section" aria-labelledby="boutons-titre">
+                <div class="container">
+                  <h2 id="boutons-titre">Boutons (extraits réels)</h2>
+                  <div class="button-set">
+                    <a class="btn btn--primary" href="contact.html">Discutons de votre projet</a>
+                    <a class="btn btn--ghost" href="works.html">Découvrir nos réalisations</a>
+                    <a class="btn btn--primary" href="#offres">Explorer nos offres</a>
+                    <a class="btn btn--ghost" href="contact.html">Planifier un workshop</a>
+                    <a class="btn btn--primary" href="mailto:talents@openink.agency">Envoyer une candidature
+                      spontanée</a>
+                  </div>
+                </div>
+              </section>
+
+              <section id="formulaires" class="guide-section" aria-labelledby="formulaires-titre">
+                <div class="container">
+                  <h2 id="formulaires-titre">Formulaires</h2>
+                  <form class="form form--example">
+                    <div class="form__group">
+                      <label for="ex-nom">Nom</label>
+                      <input id="ex-nom" type="text" placeholder="Votre nom" />
+                      <p class="form__message is-error">Le champ est requis.</p>
+                    </div>
+                    <div class="form__group">
+                      <label for="ex-email">Email</label>
+                      <input id="ex-email" type="email" placeholder="vous@exemple.com" />
+                      <p class="form__message is-success">Adresse valide.</p>
+                    </div>
+                    <div class="form__group">
+                      <label for="ex-select">Service</label>
+                      <select id="ex-select">
+                        <option>Branding</option>
+                        <option>Design produit</option>
+                        <option>Stratégie</option>
+                      </select>
+                    </div>
+                    <div class="form__group">
+                      <label for="ex-message">Message</label>
+                      <textarea id="ex-message" rows="4"></textarea>
+                    </div>
+                    <div class="form__actions">
+                      <button class="btn btn--primary" type="submit">Envoyer</button>
+                    </div>
+                  </form>
+                  <pre><code class="language-html">&lt;form class="form"&gt;
+  &lt;div class="form__group"&gt;...&lt;/div&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+              </section>
+
+              <section id="cards" class="guide-section" aria-labelledby="cards-titre">
+                <div class="container">
+                  <h2 id="cards-titre">Cartes (extraits réels)</h2>
+                  <div class="grid grid--3">
+                    <!-- Carte service 1 -->
+                    <article class="card card--service card1">
+                      <div class="container">
+                          <img 
+                            src="assets/img/works/full/strategie-publicitaire-reseaux-sociaux-380.webp"
+                            srcset="assets/img/works/full/strategie-publicitaire-reseaux-sociaux-220.webp 220w, assets/img/works/full/strategie-publicitaire-reseaux-sociaux-380.webp 380w, assets/img/works/full/strategie-publicitaire-reseaux-sociaux.webp 1200w"
+                            sizes="(max-width: 400px) 220px, (max-width: 800px) 380px, 1200px"
+                            alt="Stratégie publicitaire & réseaux sociaux"
+                            loading="lazy">
+                      </div>
+                      <div class="details">
+                        <h3>Stratégie publicitaire & gestion des réseaux sociaux</h3>
+                        <p>Touchez la bonne audience, au bon moment.<br><br>
+                          Nous analysons votre marché, définissons vos cibles et concevons des campagnes publicitaires
+                          performantes, en respectant votre budget. Chaque campagne est optimisée et suivie grâce à des
+                          indicateurs de performance (KPI) définis en amont. Nous assurons également la gestion de vos
+                          réseaux sociaux, avec des contenus adaptés pour maximiser l’engagement et la croissance.</p>
+                        <a class="link-arrow" href="services.html#publicite">Voir le service</a>
+                      </div>
+                    </article>
+                    <!-- Carte service 2 -->
+                    <article class="card card--service card2">
+                      <div class="container">
+                          <img 
+                            src="assets/img/works/full/suivi-performances-optimisation-380.webp"
+                            srcset="assets/img/works/full/suivi-performances-optimisation-220.webp 220w, assets/img/works/full/suivi-performances-optimisation-380.webp 380w, assets/img/works/full/suivi-performances-optimisation.webp 1200w"
+                            sizes="(max-width: 400px) 220px, (max-width: 800px) 380px, 1200px"
+                            alt="Suivi des performances & optimisation"
+                            loading="lazy">
+                      </div>
+                      <div class="details">
+                        <h3>Suivi des performances & optimisation</h3>
+                        <p>Une analyse continue pour des résultats concrets.<br><br>
+                          Nous assurons un suivi régulier des indicateurs clés de performance pour ajuster
+                          continuellement la stratégie. Cette analyse permet d’identifier les leviers de croissance et
+                          d’améliorer les performances sur le long terme.</p>
+                        <a class="link-arrow" href="services.html#suivi">Voir le service</a>
+                      </div>
+                    </article>
+                    <!-- Carte service 3 -->
+                    <article class="card card--service card3">
+                      <div class="container">
+                          <img 
+                            src="assets/img/works/full/creation-contenu-visuel-video-380.webp"
+                            srcset="assets/img/works/full/creation-contenu-visuel-video-220.webp 220w, assets/img/works/full/creation-contenu-visuel-video-380.webp 380w, assets/img/works/full/creation-contenu-visuel-video.webp 1200w"
+                            sizes="(max-width: 400px) 220px, (max-width: 800px) 380px, 1200px"
+                            alt="Création de contenu visuel et vidéo"
+                            loading="lazy">
+                      </div>
+                      <div class="details">
+                        <h3>Création de contenu visuel et vidéo</h3>
+                        <p>Des contenus professionnels et authentiques.<br><br>
+                          Nous réalisons des prises de vues directement dans votre entreprise, retouchons vos photos
+                          pour coller parfaitement à votre identité visuelle et montons des vidéos dynamiques adaptées
+                          aux formats et algorithmes des différentes plateformes sociales.</p>
+                        <a class="link-arrow" href="services.html#contenu">Voir le service</a>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </section>
+
+              <section id="grilles" class="guide-section" aria-labelledby="grilles-titre">
+                <div class="container">
+                  <h2 id="grilles-titre">Grilles & layouts (extraits réels)</h2>
+                  <div class="grid-examples">
+                    <div>
+                      <h3>Grille 2 colonnes (services)</h3>
+                      <div class="grid grid--2">
+                        <article class="card card--service card1">
+                          <div class="container">
+                            <img src="assets/img/works/full/strategie-publicitaire-reseaux-sociaux.webp"
+                              alt="Stratégie publicitaire & réseaux sociaux">
+                          </div>
+                          <div class="details">
+                            <h3>Stratégie publicitaire & gestion des réseaux sociaux</h3>
+                          </div>
+                        </article>
+                        <article class="card card--service card2">
+                          <div class="container">
+                            <img src="assets/img/works/full/suivi-performances-optimisation.webp"
+                              alt="Suivi des performances & optimisation">
+                          </div>
+                          <div class="details">
+                            <h3>Suivi des performances & optimisation</h3>
+                          </div>
+                        </article>
+                      </div>
+                    </div>
+                    <div>
+                      <h3>Grille 3 colonnes (témoignages)</h3>
+                      <div class="grid grid--3">
+                        <article class="card card--testimonial">
+                          <blockquote>
+                            <p>« L'équipe Openink a profondément transformé notre marque. »</p>
+                          </blockquote>
+                          <p class="card__author">Camille D.</p>
+                        </article>
+                        <article class="card card--testimonial">
+                          <blockquote>
+                            <p>« Méthode, créativité et performance. »</p>
+                          </blockquote>
+                          <p class="card__author">Marc L.</p>
+                        </article>
+                        <article class="card card--testimonial">
+                          <blockquote>
+                            <p>« Expérience digitale cohérente. »</p>
+                          </blockquote>
+                          <p class="card__author">Lina H.</p>
+                        </article>
+                      </div>
+                    </div>
+                    <div>
+                      <h3>Grille 4 colonnes (équipe)</h3>
+                      <div class="grid grid--4">
+                        <article class="card card--team card--team1">
+                          <div class="card__icon"><img src="assets/img/icons/vision.svg" alt="Vision & Stratégie"
+                              width="48" height="48"></div>
+                          <div class="card__body">
+                            <h3 class="card__title">Strategist Director</h3>
+                          </div>
+                        </article>
+                        <article class="card card--team card--team2">
+                          <div class="card__icon"><img src="assets/img/icons/community.svg"
+                              alt="Engagement & Créativité" width="48" height="48"></div>
+                          <div class="card__body">
+                            <h3 class="card__title">Community Manager</h3>
+                          </div>
+                        </article>
+                        <article class="card card--team card--team3">
+                          <div class="card__icon"><img src="assets/img/icons/dev.svg" alt="Tech & Sur-mesure" width="48"
+                              height="48"></div>
+                          <div class="card__body">
+                            <h3 class="card__title">Développeur Web / App</h3>
+                          </div>
+                        </article>
+                        <article class="card card--team card--team4">
+                          <div class="card__icon"><img src="assets/img/icons/data.svg" alt="Analyse & Performance"
+                              width="48" height="48"></div>
+                          <div class="card__body">
+                            <h3 class="card__title">Data Analyst</h3>
+                          </div>
+                        </article>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section id="sections" class="guide-section" aria-labelledby="sections-titre">
+                <div class="container">
+                  <h2 id="sections-titre">Sections types (extraits réels)</h2>
+                  <article class="guide-example">
+                    <h3>Hero réel</h3>
+                    <div class="example-preview">
+                      <section class="hero" aria-labelledby="hero-titre">
+                        <div class="container grid grid--2">
+                          <div>
+                            <p class="eyebrow">Agence créative indépendante</p>
+                            <h1 id="hero-titre">Openink</h1>
+                            <p class="lead">Votre accompagnement digital sur-mesure.<br>Openink accompagne les
+                              entreprises dans leur développement digital avec des stratégies personnalisées, centrées
+                              sur vos objectifs et votre marché.</p>
+                            <div class="hero__cta">
+                              <a class="btn btn--primary" href="contact.html">Discutons de votre projet</a>
+                              <a class="btn btn--ghost" href="works.html">Découvrir nos réalisations</a>
+                            </div>
+                            <ul class="badge-list" aria-label="Chiffres clés">
+                              <li><span class="badge">+120 projets livrés</span></li>
+                              <li><span class="badge">Efficacité</span></li>
+                              <li><span class="badge">créativité</span></li>
+                            </ul>
+                          </div>
+                          <figure class="hero__media">
+                            <video src="assets/vids/logo_circle.webm" autoplay loop muted playsinline width="960"
+                              height="640" style="border-radius:2rem; background:#18120a;"
+                              aria-label="Animation logo Openink" poster="assets/img/hero/home-hero.webp"></video>
+                          </figure>
+                        </div>
+                      </section>
+                    </div>
+                  </article>
+                  <article class="guide-example">
+                    <h3>Metrics réels</h3>
+                    <div class="example-preview">
+                      <section class="section section--metrics" aria-labelledby="metrics-titre">
+                        <div class="container grid grid--4">
+                          <div class="section__intro">
+                            <h2 id="metrics-titre">Impact mesurable</h2>
+                            <p>Nos projets allient créativité et performance business.</p>
+                          </div>
+                          <div class="metric">
+                            <span class="metric__value">+68%</span>
+                            <p class="metric__label">Trafic organique moyen</p>
+                          </div>
+                          <div class="metric">
+                            <span class="metric__value">x3</span>
+                            <p class="metric__label">Taux de conversion</p>
+                          </div>
+                          <div class="metric">
+                            <span class="metric__value">92%</span>
+                            <p class="metric__label">Satisfaction clients</p>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                  </article>
+                  <article class="guide-example">
+                    <h3>Témoignages réels</h3>
+                    <div class="example-preview">
+                      <section class="section section--testimonials" aria-labelledby="temoignages-titre">
+                        <div class="container">
+                          <div class="section__centered">
+                            <div class="centered-block">
+                              <div class="services-intro-centered">
+                                <h2 id="temoignages-titre">Témoignages</h2>
+                                <p>Ils partagent leur expérience avec Openink et les résultats obtenus pour leur marque.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="grid grid--3">
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« L'équipe Openink a profondément transformé notre marque. Le résultat est audacieux
+                                  et parfaitement aligné à notre vision. »</p>
+                              </blockquote>
+                              <p class="card__author">Camille D., CEO Aurora</p>
+                            </article>
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« Méthode, créativité et performance : un partenaire clé pour accélérer notre
+                                  acquisition. »</p>
+                              </blockquote>
+                              <p class="card__author">Marc L., Head of Growth Spark</p>
+                            </article>
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« Ils ont créé une expérience digitale cohérente sur tous nos points de contact. Les
+                                  retours clients sont excellents. »</p>
+                              </blockquote>
+                              <p class="card__author">Lina H., CMO Horizon</p>
+                            </article>
+                          </div>
+                          <div class="grid grid--3">
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« L'équipe Openink a profondément transformé notre marque. Le résultat est audacieux
+                                  et parfaitement aligné à notre vision. »</p>
+                              </blockquote>
+                              <p class="card__author">Camille D., CEO Aurora</p>
+                            </article>
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« Méthode, créativité et performance : un partenaire clé pour accélérer notre
+                                  acquisition. »</p>
+                              </blockquote>
+                              <p class="card__author">Marc L., Head of Growth Spark</p>
+                            </article>
+                            <article class="card card--testimonial">
+                              <blockquote>
+                                <p>« Ils ont créé une expérience digitale cohérente sur tous nos points de contact. Les
+                                  retours clients sont excellents. »</p>
+                              </blockquote>
+                              <p class="card__author">Lina H., CMO Horizon</p>
+                            </article>
+                          </div>
+                        </div>
+                      </section>
+                    </div>
+                  </article>
+                  <article class="guide-example">
+                    <h3>CTA réel</h3>
+                    <div class="example-preview">
+                      <section class="section section--cta" aria-labelledby="cta-titre">
+                        <div class="container cta">
+                          <div>
+                            <h2 id="cta-titre">Prêt·e à booster votre marque&nbsp;?</h2>
+                            <p>Co-créons des expériences singulières qui marquent durablement vos audiences.</p>
+                          </div>
+                          <a class="btn btn--primary" href="contact.html">Planifier un appel</a>
+                        </div>
+                      </section>
+                    </div>
+                  </article>
+                </div>
+              </section>
+
+              <section id="carrousels" class="guide-section" aria-labelledby="carrousels-titre">
+                <div class="container">
+                  <h2 id="carrousels-titre">Carrousels & sliders</h2>
+                  <article class="guide-example">
+                    <h3>Swiper logos</h3>
+                    <div class="example-preview">
+                      <div class="logo-carousel" data-component="carousel">
+                        <button class="carousel__control" data-direction="prev" aria-label="Précédent">‹</button>
+                        <div class="carousel__viewport">
+                          <ul class="logo-carousel__list">
+                            <li><img src="assets/img/icons/placeholder-icon.webp" alt="Logo 1" width="128"
+                                height="128" /></li>
+                            <li><img src="assets/img/icons/placeholder-icon.webp" alt="Logo 2" width="128"
+                                height="128" /></li>
+                            <li><img src="assets/img/icons/placeholder-icon.webp" alt="Logo 3" width="128"
+                                height="128" /></li>
+                          </ul>
+                        </div>
+                        <button class="carousel__control" data-direction="next" aria-label="Suivant">›</button>
+                      </div>
+                    </div>
+                    <pre><code class="language-html">&lt;div class="logo-carousel" data-component="carousel"&gt;...&lt;/div&gt;</code></pre>
+                  </article>
+                </div>
+              </section>
+
+              <section id="modales" class="guide-section" aria-labelledby="modales-titre">
+                <div class="container">
+                  <h2 id="modales-titre">Modales & accordéons</h2>
+                  <article class="guide-example">
+                    <h3>Modale</h3>
+                    <div class="example-preview">
+                      <button class="btn btn--secondary" data-modal-open="demo-modal">Ouvrir la modale</button>
+                      <div class="modal" id="demo-modal" role="dialog" aria-modal="true"
+                        aria-labelledby="demo-modal-title" hidden>
+                        <div class="modal__content">
+                          <button class="modal__close" data-modal-close aria-label="Fermer">×</button>
+                          <h4 id="demo-modal-title">Titre de modale</h4>
+                          <p>Contenu de modale pour illustrer le composant.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <pre><code class="language-html">&lt;div class="modal" id="demo-modal" role="dialog" aria-modal="true" hidden&gt;...&lt;/div&gt;</code></pre>
+                  </article>
+                  <article class="guide-example">
+                    <h3>Accordéon</h3>
+                    <div class="example-preview">
+                      <div class="accordion" data-component="accordion">
+                        <div class="accordion__item">
+                          <button class="accordion__trigger" aria-expanded="false">Question 1</button>
+                          <div class="accordion__content" hidden>
+                            <p>Réponse type.</p>
+                          </div>
+                        </div>
+                        <div class="accordion__item">
+                          <button class="accordion__trigger" aria-expanded="false">Question 2</button>
+                          <div class="accordion__content" hidden>
+                            <p>Réponse type.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <pre><code class="language-html">&lt;div class="accordion" data-component="accordion"&gt;...&lt;/div&gt;</code></pre>
+                  </article>
+                </div>
+              </section>
+
+              <section id="utilitaires" class="guide-section" aria-labelledby="utilitaires-titre">
+                <div class="container">
+                  <h2 id="utilitaires-titre">Éléments utilitaires</h2>
+                  <div class="utilities-set">
+                    <span class="badge">Badge</span>
+                    <span class="tag">Tag</span>
+                    <span class="alert alert--info">Info : message informatif</span>
+                    <span class="alert alert--success">Succès : action réussie</span>
+                    <span class="alert alert--error">Erreur : un problème est survenu</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2l9 21H3z" />
+                    </svg>
+                  </div>
+                  <pre><code class="language-html">&lt;span class="badge"&gt;Badge&lt;/span&gt;
+&lt;span class="alert alert--info" role="status"&gt;Info&lt;/span&gt;</code></pre>
+                </div>
+              </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pied de page">
+    <div class="container grid grid--4">
+      <div>
+        <a class="logo" href="/index.html">
+          <img src="assets/img/logo/openink-mark.svg" alt="Openink Agency" width="64" height="64" />
+        </a>
+        <p data-footer-adresse>Agence branding & digital basé à Nantes, actif dans le monde entier.</p>
+        <p data-footer-contact>
+          <strong>Contact direct :</strong>
+          <a href="mailto:openink.agency@gmail.com">openink.agency@gmail.com</a>
+        </p>
+      </div>
+      <nav aria-label="Navigation secondaire">
+        <h2 class="footer-title">Navigation</h2>
+        <ul></ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Mentions</h2>
+        <ul class="footer-mentions"></ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Restez connectés</h2>
+        <ul class="social-list" id="social-links" aria-live="polite" aria-label="Réseaux sociaux"></ul>
+        <p class="footer-note" data-footer-copyright>© <span data-year></span> Openink Agency. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/lazyload.js" defer nonce="STATIC_NONCE"></script>
+  <script src="assets/js/main.js" defer nonce="STATIC_NONCE"></script>
+  <script src="assets/js/components.js" defer nonce="STATIC_NONCE"></script>
+</body>
+
+</html>

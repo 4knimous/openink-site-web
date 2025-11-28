@@ -1,0 +1,32 @@
+[
+  {
+    "nom": "Yakalouer",
+    "type": "café / décoration",
+    "image": "/assets/img/works/th/client-yakalouer.webp",
+    "description": "Boutique de décoration à Nantes"
+  },
+  {
+    "nom": "Conception Qualité",
+    "type": "architecture / hébergement",
+    "image": "/assets/img/works/th/client-conception-et-qualite.webp",
+    "description": "Entreprise du second oeuvre"
+  },
+  {
+    "nom": "L'étoile Graslin",
+    "type": "club",
+    "image": "/assets/img/works/th/client-etoile-graslin.webp",
+    "description": "Club privé à Nantes"
+  },
+  {
+    "nom": "La Vache Nantaise",
+    "type": "restaurant",
+    "image": "/assets/img/works/th/client-la-vache-nantaise.webp",
+    "description": "Restaurant convivial à Nantes"
+  },
+  {
+    "nom": "L'Étage Graslin",
+    "type": "club",
+    "image": "/assets/img/works/th/client-etage-graslin.webp",
+    "description": "Club festif à Nantes"
+  }
+]

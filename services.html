@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services Openink : Branding, Design, Web & Marketing Digital Nantes</title>
+  <meta name="description"
+    content="Découvrez tous les services d’Openink : branding, design, création de site web, stratégie digitale, marketing et contenu à Nantes. Solutions sur-mesure pour booster votre marque !" />
+  <meta property="og:title" content="Services Openink : Branding, Design, Web & Marketing Digital Nantes" />
+  <meta property="og:description"
+    content="Openink propose du branding, du design, de la création de site web et du marketing digital à Nantes. Découvrez nos expertises et offres sur-mesure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://openink.fr/services/" />
+  <meta property="og:image" content="https://openink.fr/assets/img/hero/services-hero.webp" />
+  <link rel="canonical" href="https://openink.fr/services/" />
+  <meta name="theme-color" content="#0b0b16" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/logo/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/logo/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/assets/img/logo/favicon-192.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  
+  <link rel="preload" href="/assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-semibold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/variables.css" />
+  <link rel="stylesheet" href="/assets/css/utilities.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/components.css" />
+  <link rel="stylesheet" href="/assets/css/animations.css" />
+  <link rel="stylesheet" href="/assets/css/pages/services.css" />
+</head>
+
+<body data-page="services">
+  <a class="skip-link" href="#contenu-principal">Passer au contenu</a>
+ <header class="site-header" data-theme="clair">
+        <div class="container flex-between">
+            <!-- Logo principal -->
+            <a class="logo" href="/index/" aria-label="Accueil Openink Agency">
+             <img src="/assets/img/logo/openink-logo.webp"
+                 srcset="/assets/img/logo/openink-logo-80.webp 80w, /assets/img/logo/openink-logo-160.webp 160w, /assets/img/logo/openink-logo.webp 320w"
+                 sizes="(max-width: 400px) 80px, (max-width: 800px) 160px, 320px"
+                 alt="Openink Agency" width="160" height="40" loading="lazy" />
+            </a>
+            <!-- Bouton menu mobile (burger) -->
+            <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu principal">
+                <span class="nav-toggle__line" aria-hidden="true"></span>
+                <span class="nav-toggle__line" aria-hidden="true"></span>
+            </button>
+            <!-- Menu de navigation principal -->
+            <nav id="navigation" class="site-nav" aria-label="Navigation principale" role="navigation">
+                <ul id="menu-principal" role="menubar">
+                    <li role="none"><a role="menuitem" href="/index/">Accueil</a></li>
+                    <li role="none"><a role="menuitem" href="/services/">Services</a></li>
+                    <li role="none"><a role="menuitem" href="/realisations/">Réalisations</a></li>
+                    <li role="none"><a role="menuitem" href="/a-propos/">A propos</a></li>
+                    <li role="none"><a class="btn btn--primary" role="menuitem" href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+  <main id="contenu-principal">
+    <section class="page-hero" aria-labelledby="services-hero-titre">
+      <div class="container grid grid--2">
+        <div>
+          <p class="eyebrow">Nos services</p>
+          <h1 id="services-hero-titre">Nos services : branding, design, web & marketing digital à Nantes</h1>
+          <p class="lead">Openink accompagne la croissance de votre marque avec des solutions sur-mesure : identité
+            visuelle, création de site web, stratégie digitale et marketing.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#offres">Explorer nos offres</a>
+            <a class="btn btn--ghost" href="/contact/" aria-label="Planifier un workshop avec Openink">Planifier un
+              workshop</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <img src="/assets/img/hero/services-hero-380.webp"
+            srcset="/assets/img/hero/services-hero-220.webp 220w, /assets/img/hero/services-hero-380.webp 380w, /assets/img/hero/services-hero.webp 960w"
+            sizes="(max-width: 400px) 220px, (max-width: 800px) 380px, 960px"
+            alt="Illustration : équipe créative travaillant sur une identité visuelle" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="offres" class="section section--services" aria-labelledby="offres-titre">
+      <div class="container">
+        <h2 id="offres-titre">Expertises & offres sur-mesure</h2>
+        <p class="offres-intro">Branding, design, création de site web, stratégie digitale, marketing et contenu :
+          découvrez nos expertises pour transformer et booster votre marque.</p>
+        <div class="services-list" data-services="assets/data/services.json" aria-live="polite"
+          aria-label="Liste des services"></div>
+
+      </div>
+    </section>
+
+
+    <section class="section section--faq" aria-labelledby="faq-titre">
+      <div class="container">
+        <h2 id="faq-titre">FAQ sur nos services</h2>
+        <p class="faq-intro">Vous avez une question sur le branding, le design, le web ou le marketing digital ?
+          Découvrez nos réponses et conseils d’experts.</p>
+        <div class="accordion" data-component="accordion">
+          <!-- FAQ dynamique injectée par JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pied de page">
+    <div class="container grid grid--4">
+      <div>
+        <a class="logo" href="/index/">
+          <img src="/assets/img/logo/openink-mark.webp"
+            srcset="/assets/img/logo/openink-mark-32.webp 32w, /assets/img/logo/openink-mark-64.webp 64w, /assets/img/logo/openink-mark.webp 128w"
+            sizes="(max-width: 400px) 32px, (max-width: 800px) 64px, 128px" alt="Openink Agency" width="64" height="64"
+            loading="lazy" />
+        </a>
+        <p data-footer-adresse>Agence branding & digital basé à Nantes, actif dans le monde entier.</p>
+        <p data-footer-contact>
+          <strong>Contact direct :</strong>
+          <a href="mailto:openink.digital@gmail.com">openink.digital@gmail.com</a>
+        </p>
+      </div>
+      <nav aria-label="Navigation secondaire">
+        <h2 class="footer-title">Navigation</h2>
+        <ul></ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Mentions</h2>
+        <ul class="footer-mentions"></ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Restez connectés</h2>
+        <ul class="social-list" id="social-links" aria-live="polite" aria-label="Réseaux sociaux"></ul>
+        <p class="footer-note" data-footer-copyright>© <span data-year></span> Openink Agency. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/lazyload.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/main.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/services.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/faq.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/menu.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/footer.js" defer nonce="STATIC_NONCE"></script>
+  <script src="/assets/js/components.js" defer nonce="STATIC_NONCE"></script>
+</body>
+
+</html>

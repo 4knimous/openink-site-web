@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact · Openink Agency</title>
+  <meta name="description"
+    content="Contactez Openink Agency pour discuter de votre projet branding, design, web ou contenu." />
+  <meta property="og:title" content="Contactez Openink Agency" />
+  <meta property="og:description" content="Discutons de vos objectifs business et créatifs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://openink.fr/contact.html" />
+  <meta property="og:image" content="https://openink.fr/assets/img/hero/home-hero.webp" />
+  <link rel="canonical" href="https://openink.fr/contact.html" />
+  <meta name="theme-color" content="#0b0b16" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/logo/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/logo/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/assets/img/logo/favicon-192.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="preload" href="/assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-semibold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/variables.css" />
+  <link rel="stylesheet" href="/assets/css/utilities.css" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+  <link rel="stylesheet" href="/assets/css/components.css" />
+  <link rel="stylesheet" href="/assets/css/animations.css" />
+  <link rel="stylesheet" href="/assets/css/pages/contact.css" />
+</head>
+
+<body data-page="contact">
+  <a class="skip-link" href="#contenu-principal">Passer au contenu</a>
+  <header class="site-header" data-theme="clair">
+        <div class="container flex-between">
+            <!-- Logo principal -->
+            <a class="logo" href="/index.html" aria-label="Accueil Openink Agency">
+             <img src="/assets/img/logo/openink-logo.webp"
+                 srcset="/assets/img/logo/openink-logo-80.webp 80w, /assets/img/logo/openink-logo-160.webp 160w, /assets/img/logo/openink-logo.webp 320w"
+                 sizes="(max-width: 400px) 80px, (max-width: 800px) 160px, 320px"
+                 alt="Openink Agency" width="160" height="40" loading="lazy" />
+            </a>
+            <!-- Bouton menu mobile (burger) -->
+            <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu principal">
+                <span class="nav-toggle__line" aria-hidden="true"></span>
+                <span class="nav-toggle__line" aria-hidden="true"></span>
+            </button>
+            <!-- Menu de navigation principal -->
+            <nav id="navigation" class="site-nav" aria-label="Navigation principale" role="navigation">
+                <ul id="menu-principal" role="menubar">
+                    <li role="none"><a role="menuitem" href="/index.html">Accueil</a></li>
+                    <li role="none"><a role="menuitem" href="/services.html">Services</a></li>
+                    <li role="none"><a role="menuitem" href="/realisations.html">Réalisations</a></li>
+                    <li role="none"><a role="menuitem" href="/a-propos.html">A propos</a></li>
+                    <li role="none"><a class="btn btn--primary" role="menuitem" href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+  <main id="contenu-principal">
+    <section class="page-hero" aria-labelledby="contact-hero-titre"
+      style="background: linear-gradient(135deg, rgba(19, 19, 19, 0.12), rgba(161, 112, 6, 0.352));">
+      <div class="container grid grid--2">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h1 id="contact-hero-titre">Parlons de vos ambitions.</h1>
+          <p class="lead">Remplissez le formulaire ci-dessous ou écrivez-nous directement à <a
+              href="mailto:openink.digital@gmail.com">openink.digital@gmail.com</a>.</p>
+        </div>
+        <div class="contact-info">
+          <h2>Coordonnées</h2>
+          <ul>
+            <li><strong>Email :</strong> <a href="mailto:openink.digital@gmail.com">openink.digital@gmail.com</a></li>
+            <li><strong>Téléphone :</strong> <a href="tel:+33102030405">+33 1 02 03 04 05</a></li>
+            <li><strong>Adresse :</strong> 12 rue des Créateurs, 75011 Paris</li>
+          </ul>
+          <div class="contact-highlights">
+            <p>Temps de réponse moyen : 24h</p>
+            <p>Disponibilités : lundi → vendredi, 9h-19h</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" aria-labelledby="contact-form-titre">
+      <div class="container grid grid--2">
+        <div>
+          <h2 id="contact-form-titre">Brief rapide</h2>
+          <p>Détaillez vos objectifs et contraintes, on revient vers vous avec une proposition.</p>
+          <ul class="checklist">
+            <li>Réponse en 24h ouvrées</li>
+            <li>Premier échange offert</li>
+            <li>Signature NDA disponible</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="form" action="send-contact.php" method="POST" novalidate>
+          <div class="form__group">
+            <label for="nom">Nom complet</label>
+            <input id="nom" name="name" type="text" autocomplete="name" required />
+            <p class="form__message" data-error="nom"></p>
+          </div>
+          <div class="form__group">
+            <label for="email">Email professionnel</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <p class="form__message" data-error="email"></p>
+          </div>
+          <div class="form__group">
+            <label for="entreprise">Entreprise</label>
+            <input id="entreprise" name="company" type="text" autocomplete="organization" />
+          </div>
+          <div class="form__group">
+            <label for="budget">Budget estimatif</label>
+            <select id="budget" name="budget">
+              <option value="">Sélectionnez une fourchette</option>
+              <option value="-10k">Moins de 10k€</option>
+              <option value="10-30k">10k€ – 30k€</option>
+              <option value="30-60k">30k€ – 60k€</option>
+              <option value="60+">Plus de 60k€</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="form__message" data-error="message"></p>
+          </div>
+          <div class="form__group form__group--checkbox">
+            <input id="newsletter" name="newsletter" type="checkbox" value="oui" />
+            <label for="newsletter">Je souhaite recevoir des inspirations et retours d'expérience.</label>
+          </div>
+          <p class="form__notice">Ce site est protégé par reCAPTCHA et la <a href="/legal.html">politique de
+              confidentialité</a> s'applique.</p>
+          <button class="btn btn--primary" type="submit">Envoyer ma demande</button>
+          <p class="form__message" data-success hidden>Merci&nbsp;! Nous revenons vers vous très vite.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--faq" aria-labelledby="faq-contact-titre">
+      <div class="container">
+        <h2 id="faq-contact-titre">Avant de nous écrire</h2>
+        <div class="accordion" data-component="accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">Quels types de projets
+              acceptez-vous&nbsp;?</button>
+            <div class="accordion__content" hidden>
+              <p>Nous accompagnons des startups, scale-ups et marques établies sur des missions branding, produit,
+                communication digitale et contenu.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">Proposez-vous des forfaits
+              récurrents&nbsp;?</button>
+            <div class="accordion__content" hidden>
+              <p>Oui, nous avons des offres retainer pour piloter votre design system, produire du contenu mensuel ou
+                assurer l'optimisation continue.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">Travaillez-vous à l'international&nbsp;?</button>
+            <div class="accordion__content" hidden>
+              <p>Notre équipe est basée à Paris mais nous opérons en français et en anglais, avec des clients en Europe,
+                Amérique du Nord et Moyen-Orient.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pied de page">
+    <div class="container grid grid--3">
+      <div>
+        <a class="logo" href="/index.html">
+          <img src="/assets/img/logo/openink-mark.svg" alt="Openink Agency" width="64" height="64" />
+    <img src="/assets/img/logo/openink-mark.webp"
+      srcset="/assets/img/logo/openink-mark-32.webp 32w, /assets/img/logo/openink-mark-64.webp 64w, /assets/img/logo/openink-mark.webp 128w"
+      sizes="(max-width: 400px) 32px, (max-width: 800px) 64px, 128px"
+      alt="Openink Agency" width="64" height="64" loading="lazy" />
+        </a>
+        <p>Studio branding & digital basé à Paris, actif dans le monde entier.</p>
+        <p>
+          <strong>Contact direct :</strong>
+          <a href="mailto:openink.digital@gmail.com">openink.digital@gmail.com</a>
+        </p>
+      </div>
+      <nav aria-label="Navigation secondaire">
+        <h2 class="footer-title">Navigation</h2>
+        <ul></ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Mentions</h2>
+        <ul class="footer-mentions"></ul>
+        </nav>
+        <div>
+          <h2 class="footer-title">Restez connectés</h2>
+          <ul class="social-list" id="social-links" aria-live="polite"></ul>
+          <p class="footer-note">© <span data-year></span> Openink Agency. Tous droits réservés.</p>
+        </div>
+      </div>
+  </footer>
+
+  <script src="/assets/js/lazyload.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/menu.js" defer></script>
+  <script src="/assets/js/components.js" defer></script>
+  <script src="/assets/js/form.js" defer></script>
+</body>
+
+</html>

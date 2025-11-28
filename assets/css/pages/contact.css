@@ -1,0 +1,32 @@
+body[data-page="contact"] .page-hero {
+  background: radial-gradient(circle at right, rgba(255, 77, 103, 0.16), transparent 55%);
+}
+
+.contact-info {
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.contact-highlights {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.section--contact {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-lg);
+  margin-inline: auto;
+}

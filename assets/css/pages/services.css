@@ -1,0 +1,109 @@
+body[data-page="services"] .page-hero::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  position: absolute;
+  left: 50%;
+  bottom: 2.5rem;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #e6b86a 0%, #fffbe6 100%);
+  border-radius: 2px;
+  opacity: 0.85;
+}
+@media (max-width: 720px) {
+  #services-hero-titre {
+    text-align: center;
+  }
+}
+/* Centrage du titre Questions fréquentes */
+.section--faq h2 {
+  text-align: center;
+}
+
+.section--services h2 {
+  text-align: center;
+}
+
+.faq-intro {
+  text-align: center;
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+}
+
+.offres-intro {
+  text-align: center;
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+}
+body[data-page="services"] .page-hero {
+  min-height: clamp(600px, 90vh, 900px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  position: relative;
+  background: #000000;
+}
+
+body[data-page="services"] .page-hero .container.grid--2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 2rem 2rem;
+  height: 100%;
+}
+
+@media (max-width: 900px) {
+  body[data-page="services"] .page-hero {
+    min-height: clamp(400px, 70vh, 600px);
+  }
+  body[data-page="services"] .page-hero .container.grid--2 {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2.5rem 1rem 1.5rem 1rem;
+    height: 100%;
+  }
+  .hero__media {
+    margin-top: 1.5rem;
+  }
+  body[data-page="services"] .page-hero {
+    padding-block: 0 !important;
+  }
+}
+
+.services-list {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.service-card {
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  display: grid;
+  gap: 1rem;
+}
+
+.service-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--color-text-muted);
+}
+
+.process-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card--pricing {
+  background: rgba(255, 255, 255, 0.1);
+}

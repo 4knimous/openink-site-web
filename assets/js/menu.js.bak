@@ -1,0 +1,106 @@
+// Backup du menu.js
+// ... Copie du contenu original ...
+
+// assets/js/menu.js
+// Injecte dynamiquement le menu principal à partir de menu.json
+
+// Correction du chemin menu.json selon le dossier courant
+            const renderMenu = (data) => {
+              return data.map(item => {
+                let href = item.href;
+                if (needsParent && !href.startsWith('../')) {
+                  href = '../' + href;
+                } else if (!needsParent && href.startsWith('../')) {
+                  href = href.replace(/^\.\//, '').replace(/^\.\.\//, '');
+                }
+                // Détection de la page active
+
+                (function () {
+                  document.addEventListener('DOMContentLoaded', () => {
+                    var menuPath = '/assets/data/menu.json';
+                    fetch(menuPath)
+                      .then(r => r.json())
+                      .then(data => {
+                        if (!Array.isArray(data)) return;
+                        const nav = document.getElementById('navigation');
+                        if (!nav) return;
+                        const ul = nav.querySelector('ul');
+                        if (!ul) return;
+                        ul.setAttribute('role', 'menubar');
+                        const path = window.location.pathname;
+                        const needsParent = /\/services\//.test(path) || /\/services\/.+\.html$/.test(path);
+                        const renderMenu = (data) => {
+                          return data.map(item => {
+                            let href = item.href;
+                            if (needsParent && !href.startsWith('../')) {
+                              href = '../' + href;
+                            } else if (!needsParent && href.startsWith('../')) {
+                              href = href.replace(/^\.\//, '').replace(/^\.\.\//, '');
+                            }
+                            // Détection de la page active
+                            let isActive = false;
+                            const currentPath = window.location.pathname.split('/').pop();
+                            const hrefClean = href.replace(/^\.\.\//, '').replace(/^\.\//, '');
+                            if (currentPath === hrefClean) {
+                              isActive = true;
+                            }
+                            let classes = item.class ? item.class : '';
+                            if (isActive) {
+                              classes += (classes ? ' ' : '') + 'is-active';
+                            }
+                            const classAttr = classes ? ` class="${classes}"` : '';
+                            const activeAttr = isActive ? ' aria-current="page"' : '';
+                            return `<li role="none"><a href="${href}"${classAttr}${activeAttr} role="menuitem">${item.label}</a></li>`;
+                          }).join('');
+                        };
+                        if (window._trustedTypesPolicy && typeof window._trustedTypesPolicy.createHTML === 'function') {
+                          ul.innerHTML = window._trustedTypesPolicy.createHTML(renderMenu(data));
+                        } else {
+                          ul.innerHTML = renderMenu(data);
+                        }
+                      });
+                  });
+                })();
+                }
+                // Détection de la page active
+                let isActive = false;
+                const currentPath = window.location.pathname.split('/').pop();
+                const hrefClean = href.replace(/^\.\.\//, '').replace(/^\.\//, '');
+                if (currentPath === hrefClean) {
+                  isActive = true;
+                }
+                let classes = item.class ? item.class : '';
+                if (isActive) {
+                  classes += (classes ? ' ' : '') + 'is-active';
+                }
+                const classAttr = classes ? ` class="${classes}"` : '';
+                const activeAttr = isActive ? ' aria-current="page"' : '';
+                return `<li role="none"><a href="${href}"${classAttr}${activeAttr} role="menuitem">${item.label}</a></li>`;
+              }).join('');
+            }
+          }
+        }
+        // Menu secondaire (footer)
+        document.querySelectorAll('nav[aria-label="Navigation secondaire"] ul').forEach(ul => {
+          const html = data
+            .filter(item => !item.class) // On ne met pas le bouton dans le footer
+            .map(item => `<li><a href="${item.href}">${item.label}</a></li>`)
+            .join('');
+          if (window.trustedTypes) {
+            if (!window._trustedTypesPolicy) {
+              if (!window._trustedTypesPolicy) {
+                try {
+                  window._trustedTypesPolicy = trustedTypes.createPolicy('default', { createHTML: (s) => s });
+                } catch (e) {
+                  window._trustedTypesPolicy = trustedTypes.getPolicy ? trustedTypes.getPolicy('default') : null;
+                }
+              }
+            }
+            ul.innerHTML = window._trustedTypesPolicy.createHTML(html);
+          } else {
+            ul.innerHTML = html;
+          }
+        });
+      });
+  });
+})();

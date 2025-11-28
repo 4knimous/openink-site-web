@@ -1,0 +1,52 @@
+[
+  {
+    "id": "yakalouer",
+    "title": "Yakalouer Nantes",
+    "excerpt": "Location de décoration et mobilier événementiel, branding, e-commerce et portfolio créatif.",
+    "thumbnail": "/assets/img/works/th/client-yakalouer.webp",
+    "url": "/clients-openink/yakalouer.html",
+    "services": ["branding", "e-commerce", "stratégie digitale", "contenu", "réseaux sociaux"],
+    "sector": "événementiel",
+    "year": 2025
+  },
+  {
+    "id": "la-vache-nantaise",
+    "title": "La Vache Nantaise",
+    "excerpt": "Institution gourmande nantaise, branding, site web, stratégie digitale et contenu.",
+    "thumbnail": "/assets/img/works/th/client-la-vache-nantaise.webp",
+    "url": "/clients-openink/la-vache-nantaise.html",
+    "services": ["branding", "site web", "stratégie digitale", "contenu", "réseaux sociaux"],
+    "sector": "restauration",
+    "year": 2025
+  },
+  {
+    "id": "etage-graslin",
+    "title": "L'Étage Graslin",
+    "excerpt": "Lieu festif à Nantes, branding, identité visuelle, UX et expérience client.",
+    "thumbnail": "/assets/img/works/th/client-etage-graslin.webp",
+    "url": "/clients-openink/etage-graslin.html",
+    "services": ["branding", "identité visuelle", "UX", "parcours client", "galerie photo"],
+    "sector": "lieu de nuit",
+    "year": 2024
+  },
+  {
+    "id": "conception-qualite",
+    "title": "Conception & Qualité",
+    "excerpt": "Rénovation d’intérieur à Nantes & Vendée, branding, site vitrine et stratégie digitale.",
+    "thumbnail": "/assets/img/works/th/client-conception-et-qualite.webp",
+    "url": "/clients-openink/conception-et-qualiter.html",
+    "services": ["branding", "site vitrine", "stratégie digitale", "contenu", "réseaux sociaux"],
+    "sector": "rénovation",
+    "year": 2025
+  },
+  {
+    "id": "etoile-graslin",
+    "title": "Etoile Graslin",
+    "excerpt": "Club privé iconique à Nantes, branding, identité, UX et expérience nocturne.",
+    "thumbnail": "/assets/img/works/th/client-etoile-graslin.webp",
+    "url": "/clients-openink/etoile-graslin.html",
+    "services": ["branding", "identité visuelle", "UX", "parcours client", "galerie photo"],
+    "sector": "club",
+    "year": 2024
+  }
+]

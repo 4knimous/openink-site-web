@@ -1,0 +1,90 @@
+// Backup du footer.js
+// ... Copie du contenu original ...
+
+// assets/js/footer.js
+// Injecte dynamiquement les infos du footer à partir de footer.json
+
+(function () {
+  document.addEventListener('DOMContentLoaded', () => {
+  fetch('/assets/data/footer.json')
+      .then(r => r.json())
+      .then(data => {
+        if (!Array.isArray(data)) return;
+        // Adresse
+        const adresse = data.find(item => item.type === 'adresse');
+        if (adresse) {
+          const adresseEl = document.querySelector('.site-footer [data-footer-adresse]');
+          if (adresseEl) adresseEl.textContent = adresse.label;
+        }
+        // Contact
+        const contact = data.find(item => item.type === 'contact');
+        if (contact) {
+          const contactEl = document.querySelector('.site-footer [data-footer-contact]');
+          if (contactEl) {
+            if (window.trustedTypes) {
+              if (!window._trustedTypesPolicy) {
+                if (!window._trustedTypesPolicy) {
+                  try {
+                    window._trustedTypesPolicy = trustedTypes.createPolicy('default', { createHTML: (s) => s });
+                  } catch (e) {
+                    window._trustedTypesPolicy = trustedTypes.getPolicy ? trustedTypes.getPolicy('default') : null;
+                  }
+                }
+              }
+              if (window._trustedTypesPolicy && typeof window._trustedTypesPolicy.createHTML === 'function') {
+                contactEl.innerHTML = window._trustedTypesPolicy.createHTML(`<strong>${contact.label}</strong> <a href="mailto:${contact.email}">${contact.email}</a>`);
+              } else {
+                contactEl.innerHTML = `<strong>${contact.label}</strong> <a href="mailto:${contact.email}">${contact.email}</a>`;
+              }
+            } else {
+              contactEl.innerHTML = `<strong>${contact.label}</strong> <a href="mailto:${contact.email}">${contact.email}</a>`;
+            }
+          }
+        }
+        // Copyright
+        const copyright = data.find(item => item.type === 'copyright');
+        if (copyright) {
+          const copyrightEl = document.querySelector('.site-footer [data-footer-copyright]');
+          if (copyrightEl) copyrightEl.textContent = copyright.label;
+        }
+
+          // Navigation
+          const navigation = data.find(item => item.type === 'navigation');
+          if (navigation && Array.isArray(navigation.links)) {
+            const navEl = document.querySelector('.site-footer ul');
+            if (navEl) {
+              if (window.trustedTypes) {
+                if (!window._trustedTypesPolicy) {
+                  if (!window._trustedTypesPolicy) {
+                    try {
+                      window._trustedTypesPolicy = trustedTypes.createPolicy('default', { createHTML: (s) => s });
+                    } catch (e) {
+                      window._trustedTypesPolicy = trustedTypes.getPolicy ? trustedTypes.getPolicy('default') : null;
+                    }
+                  }
+                }
+                navEl.innerHTML = window._trustedTypesPolicy.createHTML(navigation.links.map(link => `<li><a href="${link.url}">${link.label}</a></li>`).join(''));
+              } else {
+                navEl.innerHTML = navigation.links.map(link => `<li><a href="${link.url}">${link.label}</a></li>`).join('');
+              }
+            }
+          }
+
+          // Mentions
+          const mentions = data.find(item => item.type === 'mentions');
+          if (mentions && Array.isArray(mentions.links)) {
+            const mentionsEl = document.querySelector('.site-footer .footer-mentions');
+            if (mentionsEl) {
+              if (window.trustedTypes) {
+                if (!window._trustedTypesPolicy) {
+                  window._trustedTypesPolicy = trustedTypes.createPolicy('default', { createHTML: (s) => s });
+                }
+                mentionsEl.innerHTML = window._trustedTypesPolicy.createHTML(mentions.links.map(link => `<li><a href="${link.url}">${link.label}</a></li>`).join(''));
+              } else {
+                mentionsEl.innerHTML = mentions.links.map(link => `<li><a href="${link.url}">${link.label}</a></li>`).join('');
+              }
+            }
+          }
+      });
+  });
+})();

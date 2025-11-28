@@ -1,0 +1,7 @@
+[
+  { "label": "Accueil", "href": "/index/" },
+  { "label": "Services", "href": "/services/" },
+  { "label": "Réalisations", "href": "/realisations/" },
+  { "label": "A propos", "href": "/a-propos/" },
+  { "label": "Contact", "href": "/contact/", "class": "btn btn--primary" }
+]

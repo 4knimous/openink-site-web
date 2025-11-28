@@ -1,0 +1,29 @@
+[
+  {
+    "type": "adresse",
+    "label": "Agence branding & digital basé à Nantes, actif dans le monde entier."
+  },
+  {
+    "type": "contact",
+    "label": "Contact direct :",
+    "email": "openink.digital@gmail.com"
+  },
+  {
+    "type": "copyright",
+    "label": "© Openink Agency. Tous droits réservés."
+  },
+  {
+    "type": "navigation",
+    "links": [
+      { "label": "Services", "url": "/services.html" },
+      { "label": "Réalisations", "url": "/realisation.html" },
+      { "label": "Agence", "url": "/a-propos.html" },
+      { "label": "Contact", "url": "/contact.html" }
+    ]
+  },
+  {
+    "type": "mentions",
+    "links": [
+      { "label": "Legal", "url": "/legal.html" }    ]
+  }
+]

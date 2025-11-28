@@ -1,0 +1,106 @@
+[
+  {
+    "id": "kpi",
+    "title": "Analyse de performance & KPI",
+    "description": "Suivi, analyse et optimisation de vos indicateurs clés pour piloter la croissance et la rentabilité.",
+    "deliverables": [
+      "Audit de performance digitale",
+      "Mise en place de tableaux de bord KPI",
+      "Analyse de trafic et conversion",
+      "Recommandations d’optimisation"
+    ],
+    "cta": "Mesurer vos KPIs",
+    "url": "/services-openink/service-kpi/"
+  },
+  {
+    "id": "contenu",
+    "title": "Création de contenu",
+    "description": "Production de contenus engageants : rédaction, photo, vidéo, motion design, adaptés à chaque canal.",
+    "deliverables": [
+      "Stratégie éditoriale",
+      "Rédaction web & storytelling",
+      "Production photo/vidéo",
+      "Motion design & animation"
+    ],
+    "cta": "Créer du contenu",
+    "url": "/services-openink/service-contenu.html"
+  },
+  {
+    "id": "web",
+    "title": "Création de site web",
+    "description": "Conception et développement de sites vitrines, e-commerce et plateformes sur-mesure, optimisés pour la conversion.",
+    "deliverables": [
+      "Cahier des charges & wireframes",
+      "Design UI/UX personnalisé",
+      "Développement front-end & back-end",
+      "Optimisation SEO & analytics"
+    ],
+    "cta": "Lancer votre site web",
+    "url": "/services-openink/service-web.html"
+  },
+  {
+    "id": "app",
+    "title": "Création d’application et logiciel",
+    "description": "Développement d’applications mobiles, SaaS et logiciels métiers pour digitaliser vos process et services.",
+    "deliverables": [
+      "Conception fonctionnelle",
+      "Développement mobile & desktop",
+      "Intégration API & services tiers",
+      "Maintenance & évolutions"
+    ],
+    "cta": "Votre application",
+    "url": "/services-openink/service-app.html"
+  },
+  {
+    "id": "social",
+    "title": "Gestion des réseaux sociaux",
+    "description": "Animation, modération et développement de votre présence sur les réseaux sociaux pour engager votre communauté.",
+    "deliverables": [
+      "Stratégie social media",
+      "Animation & modération",
+      "Création de contenus dédiés",
+      "Reporting & analyse de performance"
+    ],
+    "cta": "Booster vos réseaux",
+    "url": "/services-openink/service-social.html"
+  },
+  {
+    "id": "ads",
+    "title": "Publicité sur les réseaux sociaux",
+    "description": "Création et gestion de campagnes publicitaires performantes sur Facebook, Instagram, LinkedIn, TikTok, etc.",
+    "deliverables": [
+      "Définition des audiences",
+      "Création des visuels & messages",
+      "Paramétrage des campagnes",
+      "Optimisation & reporting"
+    ],
+    "cta": "Campagne social ads",
+    "url": "/services-openink/service-ads.html"
+  },
+  {
+    "id": "seo",
+    "title": "SEO et Référencement naturel",
+    "description": "Optimisation technique et éditoriale pour améliorer la visibilité de votre site sur Google et générer du trafic qualifié.",
+    "deliverables": [
+      "Audit SEO technique",
+      "Optimisation on-page",
+      "Stratégie de contenu SEO",
+      "Suivi de positionnement"
+    ],
+    "cta": "Optimiser votre SEO",
+    "url": "/services-openink/service-seo.html"
+  },
+  {
+    "id": "strategie",
+    "title": "Stratégie et marketing digital",
+    "description": "Définition de stratégies digitales sur-mesure : acquisition, fidélisation, automation, CRM, emailing, analytics.",
+    "deliverables": [
+      "Audit & benchmark digital",
+      "Plan d’acquisition multicanal",
+      "Mise en place d’automations",
+      "Analyse de la performance"
+    ],
+    "cta": "Stratégie digitale",
+    "url": "/services-openink/service-strategie.html"
+  }
+]

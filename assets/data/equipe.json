@@ -1,0 +1,30 @@
+[
+  {
+    "role": "Strategist Director",
+    "icon": "/assets/img/icons/vision.svg",
+    "subtitle": "Vision & Stratégie",
+  "description": "À la tête d’Openink, notre Strategist Director orchestre chaque projet avec une vision globale et une exigence d’excellence. Il coordonne les pôles marketing, développement et design pour garantir cohérence, innovation et performance.",
+  "mission": "Transformer vos ambitions en résultats concrets, du brief à la réussite."
+  },
+  {
+    "role": "Community Manager",
+    "icon": "/assets/img/icons/community.svg",
+    "subtitle": "Engagement & Créativité",
+  "description": "Notre Community Manager anime vos réseaux avec passion, maîtrise les outils de création (Canva, Photoshop, Meta Suite…) et veille à la cohérence de votre image.",
+  "mission": "Créer des contenus engageants, optimiser la visibilité et fédérer vos communautés autour de votre marque."
+  },
+  {
+    "role": "Développeur Web / App",
+    "icon": "/assets/img/icons/dev.svg",
+    "subtitle": "Tech & Sur-mesure",
+  "description": "Notre développeur conçoit des sites et applications performants, responsives et sécurisés. Il maîtrise les technologies modernes (HTML, CSS, JS, React, WordPress…) et collabore avec les équipes design et marketing.",
+  "mission": "Livrer des sites webs et applications, évolutives et optimisées SEO."
+  },
+  {
+    "role": "Data Analyst",
+    "icon": "/assets/img/icons/data.svg",
+    "subtitle": "Analyse & Performance",
+  "description": "Notre Data Analyst transforme les données en leviers de croissance. Il collecte, analyse et interprète les KPIs pour piloter vos campagnes et optimiser chaque action.",
+  "mission": "Éclairer les décisions stratégiques et maximiser votre retour sur investissement."
+  }
+]
